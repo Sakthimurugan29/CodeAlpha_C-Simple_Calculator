@@ -4,8 +4,6 @@
 A simple C program to perform basic arithmetic operations:
 ✨ Addition, ✨ Subtraction, ✨ Multiplication, and ✨ Division – implemented using a switch case.
 
-This project is created as part of #CodeAlpha. 🚀
-
 📌 Features
 
 Menu-driven program with switch case
